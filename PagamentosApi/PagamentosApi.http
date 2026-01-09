@@ -1,0 +1,6 @@
+@PagamentosApi_HostAddress = http://localhost:5068
+
+GET {{PagamentosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
